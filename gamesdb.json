@@ -62,6 +62,13 @@
       "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
       "description": "",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/mouse-racer/"
+    },
+    {
+      "id": 10,
+      "title": "Робот-Кур'єр",
+      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "description": "",
+      "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/robot-courier/"
     }
   ]
 }
