@@ -33,7 +33,7 @@
       "title": "Будівник Клавіатури!",
       "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/KeyboardBuilder/keyboardbuilderlogo.jpg?raw=true",
       "description": "«Збирач Клавіатури» — це захоплива гра-пазл, у якій ви зможете відчути себе справжнім майстром зі складання кастомних клавіатур! Зберіть компактну клавіатуру на 61 деталь, повертаючи кожну клавішу на своє правильне місце",
-      "gameUrl": "https://infostudy-gymnasium201-kyiv.github.io/games/KeyboardBuilder/"
+      "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/key-puzzle/"
     },
     {
       "id": 6,
@@ -41,6 +41,27 @@
       "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
       "description": "",
       "gameUrl": "https://infostudy-gymnasium201-kyiv.github.io/games/InfoBoardGame/"
+    },
+    {
+      "id": 7,
+      "title": "Тренажер мишки та клавіатури",
+      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "description": "",
+      "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/pc-trainer/"
+    },
+    {
+      "id": 8,
+      "title": "Сортувальня",
+      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "description": "",
+      "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/sortuvalnia/"
+    },
+    {
+      "id": 9,
+      "title": "Mouse Racer",
+      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "description": "",
+      "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/mouse-racer/"
     }
   ]
 }
