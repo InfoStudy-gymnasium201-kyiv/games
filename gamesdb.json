@@ -3,70 +3,70 @@
     {
       "id": 1,
       "title": "Block Dungeon - Angry Birds Adventure",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/Images/BlockDungeonAngryBirds.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/Images/BlockDungeonAngryBirds.jpg",
       "description": "Block Dungeon: Angry Bird Edition — це навчальна онлайн-гра та тренажер з програмування для засвоєння базових понять алгоритмізації, де гравцеві потрібно складати алгоритми дій, щоб разом зі злими птахами спіймати усіх свиней!",
       "gameUrl": "https://infostudy-gymnasium201-kyiv.github.io/games/BlockDungeon/?tp=angry-birds"
     },
     {
       "id": 2,
       "title": "Puzzler - Збирай будь який пазл!",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/Puzzler/puzzlerlogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/Puzzler/puzzlerlogo.jpg",
       "description": "«Puzzler» — це інтерактивна онлайн-гра, розроблена для розвитку уваги, логіки та дрібної моторики у дітей.",
       "gameUrl": "https://infostudy-gymnasium201-kyiv.github.io/games/Puzzler/"
     },
     {
       "id": 3,
       "title": "Дитяча алхімія!!",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/Alchemy/alchemylogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/Alchemy/alchemylogo.jpg",
       "description": "Пориньте у захопливий світ комбінацій та відкриттів! Починайте з базових елементів — Вогню, Води, Землі та Повітря — та поєднуйте їх, щоб відкривати нові предмети, явища та споруди.",
       "gameUrl": "https://infostudy-gymnasium201-kyiv.github.io/games/Alchemy/"
     },
     {
       "id": 4,
       "title": "Математичний Квіз!",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/MathGame/mathgamelogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/MathGame/mathgamelogo.jpg",
       "description": "Прокачуй свої математичні навички у формі захопливої гри! Розв'язуй приклади, заробляй зірочки та ставай майстром усної лічби.",
       "gameUrl": "https://infostudy-gymnasium201-kyiv.github.io/games/MathGame/"
     },
     {
       "id": 5,
       "title": "Будівник Клавіатури!",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/KeyboardBuilder/keyboardbuilderlogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/KeyboardBuilder/keyboardbuilderlogo.jpg",
       "description": "«Збирач Клавіатури» — це захоплива гра-пазл, у якій ви зможете відчути себе справжнім майстром зі складання кастомних клавіатур! Зберіть компактну клавіатуру на 61 деталь, повертаючи кожну клавішу на своє правильне місце",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/key-puzzle/"
     },
     {
       "id": 6,
       "title": "Інформатичний Квіз!",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
       "description": "",
       "gameUrl": "https://infostudy-gymnasium201-kyiv.github.io/games/InfoBoardGame/"
     },
     {
       "id": 7,
       "title": "Тренажер мишки та клавіатури",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
       "description": "",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/pc-trainer/"
     },
     {
       "id": 8,
       "title": "Сортувальня",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
       "description": "",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/sortuvalnia/"
     },
     {
       "id": 9,
       "title": "Mouse Racer",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
       "description": "",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/mouse-racer/"
     },
     {
       "id": 10,
       "title": "Робот-Кур'єр",
-      "image": "https://github.com/InfoStudy-gymnasium201-kyiv/games/blob/main/InfoBoardGame/infoboardgamelogo.jpg?raw=true",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
       "description": "",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/robot-courier/"
     }
