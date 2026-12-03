@@ -32,7 +32,7 @@
       "id": 5,
       "title": "Будівник Клавіатури!",
       "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/KeyboardBuilder/keyboardbuilderlogo.jpg",
-      "description": "«Збирач Клавіатури» — це захоплива гра-пазл, у якій ви зможете відчути себе справжнім майстром зі складання кастомних клавіатур! Зберіть компактну клавіатуру на 61 деталь, повертаючи кожну клавішу на своє правильне місце",
+      "description": "Автор: Мрочко Олександр Васильович. «Збирач Клавіатури» — це захоплива гра-пазл, у якій ви зможете відчути себе справжнім майстром зі складання кастомних клавіатур! Зберіть компактну клавіатуру на 61 деталь, повертаючи кожну клавішу на своє правильне місце",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/key-puzzle/"
     },
     {
@@ -46,28 +46,28 @@
       "id": 7,
       "title": "Тренажер мишки та клавіатури",
       "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
-      "description": "",
+      "description": "Автор: Мрочко Олександр Васильович. Перші кроки з комп'ютером разом з котиком Фіфі",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/pc-trainer/"
     },
     {
       "id": 8,
       "title": "Сортувальня",
       "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
-      "description": "",
+      "description": "Автор: Мрочко Олександр Васильович. Розклади предмети по кошиках, порахуй, додай і відніми.",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/sortuvalnia/"
     },
     {
       "id": 9,
       "title": "Mouse Racer",
       "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
-      "description": "",
+      "description": "Автор: Мрочко Олександр Васильович. Аркадні перегони де мишка - це твоє кермо",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/mouse-racer/"
     },
     {
       "id": 10,
       "title": "Робот-Кур'єр",
       "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
-      "description": "",
+      "description": "Автор: Мрочко Олександр Васильович. Склади програму з блоків — і робот рознесе посилки по будинках. Від перших кроків до циклів і умов.",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/robot-courier/"
     }
   ]
