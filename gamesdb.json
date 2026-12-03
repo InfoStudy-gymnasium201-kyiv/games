@@ -52,7 +52,7 @@
     {
       "id": 8,
       "title": "Сортувальня",
-      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/Images/sort-game-pic.jpg",
       "description": "Автор: Мрочко Олександр Васильович. Розклади предмети по кошиках, порахуй, додай і відніми.",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/sortuvalnia/"
     },
