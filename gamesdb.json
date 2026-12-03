@@ -66,7 +66,7 @@
     {
       "id": 10,
       "title": "Робот-Кур'єр",
-      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/InfoBoardGame/infoboardgamelogo.jpg",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/Images/delivery-bot-game-pic.jpg",
       "description": "Автор: Мрочко Олександр Васильович. Склади програму з блоків — і робот рознесе посилки по будинках. Від перших кроків до циклів і умов.",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/robot-courier/"
     }
