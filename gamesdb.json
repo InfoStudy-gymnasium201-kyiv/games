@@ -69,6 +69,13 @@
       "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/Images/delivery-bot-game-pic.jpg",
       "description": "Автор: Мрочко Олександр Васильович. Склади програму з блоків — і робот рознесе посилки по будинках. Від перших кроків до циклів і умов.",
       "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/robot-courier/"
+    },
+    {
+      "id": 11,
+      "title": "Частини комп’ютера",
+      "image": "https://raw.githubusercontent.com/InfoStudy-gymnasium201-kyiv/games/refs/heads/main/Images/fifi-game-pic.jpg",
+      "description": "Автор: Мрочко Олександр Васильович. Перші кроки з комп'ютером разом з котиком Фіфі",
+      "gameUrl": "https://whyuxavier.github.io/it-maysternia/apps/my-first-pc/"
     }
   ]
 }
